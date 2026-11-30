@@ -27,7 +27,7 @@ function loadComponents() {
 
     footer = `
     <footer>
-        <p>© Copyright 2027. &nbsp; TC-15 - Original template by <a href="https://github.com/nahimsouza/conference-website/">nahimsouza</a>.</p>
+        <p>© Copyright 2027. IAPR TC-15 - Original template by <a href="https://github.com/nahimsouza/conference-website/">nahimsouza</a>.</p>
     </footer>
     `
 
